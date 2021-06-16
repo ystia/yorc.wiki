@@ -57,7 +57,7 @@ In order to be replayed the step state should be put in the `INITIAL` state.
 All failed steps should be updated one by one.
 However it doesn't seems to be enforced at any time that no step should be in failed state before resuming the task. **(Investigation needed)**
 
-## Options
+## Changes options
 
 ### Option 1
 
