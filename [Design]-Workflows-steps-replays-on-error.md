@@ -2,7 +2,7 @@
 
 ## Status
 
-This design document is in the `work in progress` status.
+This design document is in the `accepted` status.
 
 ## Context
 
