@@ -117,14 +117,8 @@ This option allow to keep the API signature unchanged. Several failed steps can 
 
 ## Decision
 
-**Currently under discussion and feedback collection.**
+After collecting feedback from Yorc users and specially the [Alien4Cloud](https://alien4cloud.github.io) team we decided to implement the [option 1](https://github.com/ystia/yorc/wiki/%5BDesign%5D-Workflows-steps-replays-on-error#option-1).
 
-What is the change that we're proposing and/or doing?
+Main reasons leading to this decision are the lower complexity of this implementation and keeping a consistent API.
 
-TODO
-
-## Consequences
-
-What becomes easier or more difficult to do because of this change?
-
-TODO when filled up the decision part
+Currently there is no need for batching updates of several steps states.
